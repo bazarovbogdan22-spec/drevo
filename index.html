@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ДревоВыбора: на кого поступать после 9 или 11 класса</title>
+  <meta name="claude:search" content="Тест из 28 вопросов для выбора профессии после 9 или 11 класса. Показывает живой рейтинг направлений и топ-5 из 150 профессий. Навигатор поступления ДревоВыбора.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">ДревоВыбора</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button type="button" class="btn js-start-quiz">Пройти тест</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="badge">Для учеников 9 и 11 классов</p>
+      <h1>Древо вопросов, которое подскажет, на кого поступать</h1>
+      <p class="lead">После 9 или 11 класса направлений так много, что легко выбрать наугад. Начни с того, что уже знаешь о себе.</p>
+      <div class="hero-actions">
+        <button type="button" class="btn js-start-quiz">Начать 28 вопросов</button>
+        <a class="btn btn-ghost" href="#how">Как это работает</a>
+      </div>
+    </section>
+
+    <section class="kartalar" id="how" aria-label="Как это работает">
+      <article class="karta">
+        <h2>Ты и твой характер</h2>
+        <p>28 вопросов о характере, складе ума, темпе, предметах и цели.</p>
+      </article>
+      <article class="karta">
+        <h2>Любимые предметы</h2>
+        <p>Видно, к каким направлениям и профессиям ведут твои школьные интересы.</p>
+      </article>
+      <article class="karta">
+        <h2>9 или 11 класс</h2>
+        <p>Результат показывает путь именно с твоей ступени: колледж, лицей или вуз.</p>
+      </article>
+    </section>
+
+    <section class="quiz-section" id="quiz" aria-label="Тест">
+      <div class="quiz-box">
+        <div class="progress" aria-hidden="true"><div class="progress-fill"></div></div>
+        <div class="quiz-step" aria-live="polite">
+          <noscript>Чтобы пройти тест, включи JavaScript.</noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="rating-section" id="rating">
+      <h2>Живой рейтинг направлений</h2>
+      <p class="rating-note">Отвечай на вопросы и смотри, как меняются баллы.</p>
+      <ol class="rating-list"></ol>
+    </section>
+    <section class="catalog" id="catalog">
+      <h2>Все 150 профессий в базе</h2>
+      <div class="catalog-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <strong>ДревоВыбора</strong>
+    <span>Контакты: <a href="mailto:team@example.com">team@example.com</a></span>
+    <span>© 2026</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
